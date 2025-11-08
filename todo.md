@@ -50,3 +50,13 @@
 
 ## Latest Change Request
 - [x] Remove project images from portfolio (keep descriptions only)
+
+## New Requests
+- [ ] Fix auto-refresh issue
+- [ ] Prepare complete code download
+- [ ] Provide Hostinger domain connection instructions
+
+## GitHub Upload Request
+- [ ] Create GitHub repository
+- [ ] Push project code to GitHub
+- [ ] Provide deployment instructions
