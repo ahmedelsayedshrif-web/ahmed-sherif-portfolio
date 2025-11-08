@@ -37,3 +37,13 @@
 - [x] Get project images from LinkedIn with captions
 - [x] Add program/software icons throughout the site
 - [x] Improve overall professionalism significantly
+
+## New Change Requests
+- [x] Replace personal photo with new image
+- [x] Change font for "Ahmed Elsayed Sherif" name (Playfair Display)
+- [x] Extract project information from LinkedIn screenshots
+- [x] Add SQL BikeStores project with description
+- [x] Add Workforce Analytics project details from LinkedIn
+- [x] Add Full Data Analysis Power BI project
+- [x] Add Sales Dashboard project
+- [x] Add Excel Data Analysis project

@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Mail, Phone, Linkedin, MapPin, ExternalLink, BarChart3, Database, FileSpreadsheet, TrendingUp, Download, Sparkles } from "lucide-react";
+import { Mail, Phone, Linkedin, MapPin, ExternalLink, BarChart3, Database, FileSpreadsheet, TrendingUp, Download, Sparkles, Code2 } from "lucide-react";
 import { useEffect, useRef } from "react";
 
 export default function Home() {
@@ -66,28 +66,74 @@ export default function Home() {
 
   const projects = [
     {
-      title: "Workforce Analytics Dashboard",
-      description: "Developed a comprehensive HR analytics dashboard using Power BI, Power Query, and DAX. Built interactive visualizations for employee turnover analysis, payroll tracking, and performance KPIs. Cleaned and transformed raw HR data, handling missing values and inconsistent formats. Created calculated measures using DAX for advanced analytics and designed user-friendly interface using Figma for stakeholder presentations.",
+      title: "SQL BikeStores Database Analysis",
+      description: "Completed an end-to-end SQL Data Analysis and Business Intelligence project using the BikeStores sample database. Built the entire database structure from scratch with SQL code, designed ERD to map relationships and business logic, and imported real business data for realistic analytical insights. Extracted business insights by writing, optimizing, and running advanced SQL queries to answer practical business questions.",
+      image: "/project-sql-bikestores.png",
       achievements: [
-        "Reduced HR reporting time by 50% through automated dashboard creation",
-        "Analyzed data for 500+ employee records with 100% accuracy in turnover calculations",
-        "Designed intuitive dashboard interface in Figma for optimal user experience"
+        "Designed complete ERD mapping all relationships and business logic",
+        "Built entire database structure from scratch with SQL",
+        "Solved real-world data challenges including import errors and constraints",
+        "Extracted actionable business insights through advanced SQL queries"
       ],
-      skills: ["Power BI", "Power Query", "DAX", "Figma", "Data Cleaning", "Data Visualization"],
-      icon: BarChart3,
-      color: "from-blue-500 to-cyan-500"
+      skills: ["SQL", "Database Design", "ERD", "Business Intelligence", "Data Analysis", "SSMS"],
+      icon: Database,
+      color: "from-blue-600 to-cyan-600"
     },
     {
-      title: "Business Data Analysis Project",
-      description: "Conducted full-scale business data analysis using Excel, Power BI, and Power Query. Built comprehensive data models connecting multiple data sources, created dynamic KPI calculations for profit analysis, sales performance, and product rankings. Designed interactive dashboards with drill-down capabilities for detailed business insights and presented findings to decision-makers with professional visualizations.",
+      title: "Workforce Analytics Dashboard",
+      description: "Built a complete end-to-end Workforce Analytics project using Power BI, covering everything from raw data cleanup to an interactive, decision-ready dashboard. Created an interactive dashboard to analyze employee performance, satisfaction, and identify root causes of attrition to help HR and leadership make data-driven decisions. Designed dashboard background and mockups in Figma for a polished UI.",
+      image: "/project-workforce-analytics.png",
       achievements: [
-        "Created automated reporting system reducing manual analysis time by 60%",
-        "Designed interactive dashboards with advanced drill-down capabilities",
-        "Developed comprehensive data models connecting 5+ data sources"
+        "Implemented Star Schema data modeling with fact and dimension tables",
+        "Created 10+ core DAX measures including Attrition Rate and High Performers Count",
+        "Built 2-page interactive dashboard with slicers and navigation buttons",
+        "Solved data quality issues with dynamic Date table and conditional columns"
       ],
-      skills: ["Excel", "Power BI", "Power Query", "Data Modeling", "KPI Development", "Business Intelligence"],
+      skills: ["Power BI", "Power Query", "DAX", "Figma", "Data Modeling", "Star Schema"],
+      icon: BarChart3,
+      color: "from-purple-600 to-pink-600"
+    },
+    {
+      title: "Full Data Analysis Project - Power BI",
+      description: "Completed a comprehensive end-to-end Data Analysis project delivering a professional interactive dashboard. Performed data cleaning and preparation using Power Query (standardization, missing value handling, ETL), built robust Data Model to correctly relate tables for reliable calculations, and created advanced Measures & calculations using DAX for accurate KPIs. Designed dashboard background & mockups in Figma for polished UI/UX.",
+      image: "/project-data-analysis-powerbi.png",
+      achievements: [
+        "Consolidated messy datasets into a trustworthy analytics source",
+        "Built interactive visualizations (KPIs, maps, time series, bar & donut charts)",
+        "Created decision-ready dashboard presenting clear KPIs with interactive controls",
+        "Delivered actionable insights enabling faster, data-driven decisions"
+      ],
+      skills: ["Power BI", "Power Query", "DAX", "Figma", "Data Visualization", "Business Intelligence"],
       icon: TrendingUp,
-      color: "from-purple-500 to-pink-500"
+      color: "from-indigo-600 to-blue-600"
+    },
+    {
+      title: "Sales Dashboard - Power BI",
+      description: "Built a simple yet effective Sales Dashboard as part of my data journey, highlighting main KPIs including Total Revenue (8.58M), Orders (1.6K), and Total Quantity (7K). Delivered information in a clear, actionable way to support decision-making with focus on Mountain Bikes category performance.",
+      image: "/project-sales-dashboard.png",
+      achievements: [
+        "Created clean KPI cards for quick insights",
+        "Visualized sales revenue by category showing Mountain Bikes leading performance",
+        "Designed professional dark-themed dashboard for better readability",
+        "Demonstrated ability to transform data into actionable business insights"
+      ],
+      skills: ["Power BI", "Dashboard Design", "Data Visualization", "KPI Development"],
+      icon: BarChart3,
+      color: "from-cyan-600 to-teal-600"
+    },
+    {
+      title: "Excel Data Analysis Project",
+      description: "Completed a major milestone in my data journey with a full Data Analysis project using Excel. Performed data cleaning & preparation with Power Query (ETL & cleanup), built Power Pivot data model, created Pivot Tables for actionable insights, and designed an interactive dashboard with slicers. Delivered a consolidated dashboard presenting clear KPIs (Sales, Profit, Top Products, Ship Modes) with interactive controls for fast filtering.",
+      image: "/project-excel-analysis.png",
+      achievements: [
+        "Cleaned & consolidated data sources with Power Query",
+        "Built professional Pivot Tables with strong Power Pivot model",
+        "Removed unnecessary columns and filled missing categories via Product ID lookup",
+        "Designed interactive dashboard analyzing Sales, Profit, and Regional performance"
+      ],
+      skills: ["Excel", "Power Query", "Power Pivot", "Pivot Tables", "Dashboard Design", "ETL"],
+      icon: FileSpreadsheet,
+      color: "from-green-600 to-emerald-600"
     }
   ];
 
@@ -191,7 +237,7 @@ export default function Home() {
                     <Sparkles className="h-5 w-5" />
                     Data Analyst & Visualization Expert
                   </p>
-                  <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-r from-primary via-blue-400 to-cyan-400 bg-clip-text text-transparent leading-tight">
+                  <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-r from-primary via-blue-400 to-cyan-400 bg-clip-text text-transparent leading-tight" style={{ fontFamily: "'Playfair Display', serif" }}>
                     Ahmed Elsayed Sherif
                   </h1>
                   <p className="text-2xl md:text-3xl text-muted-foreground font-semibold">
@@ -243,8 +289,7 @@ export default function Home() {
                   <img 
                     src="/ahmed-photo.png" 
                     alt="Ahmed Sherif" 
-                    className="relative z-10 w-full h-full object-cover object-top rounded-3xl shadow-2xl border-2 border-primary/20"
-                    style={{ objectPosition: 'center 20%' }}
+                    className="relative z-10 w-full h-full object-cover object-center rounded-3xl shadow-2xl border-2 border-primary/20"
                   />
                 </div>
               </div>
@@ -414,38 +459,44 @@ export default function Home() {
               {projects.map((project, index) => {
                 const Icon = project.icon;
                 return (
-                  <Card key={index} className="bg-card/30 backdrop-blur-xl border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 group">
-                    <CardHeader>
-                      <div className="flex items-start justify-between">
-                        <div className="space-y-2">
-                          <CardTitle className="text-2xl group-hover:text-primary transition-colors">{project.title}</CardTitle>
-                        </div>
-                        <div className={`p-3 rounded-xl bg-gradient-to-br ${project.color} group-hover:scale-110 transition-transform duration-300`}>
-                          <Icon className="h-8 w-8 text-white" />
-                        </div>
+                  <Card key={index} className="bg-card/30 backdrop-blur-xl border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 group overflow-hidden">
+                    {/* Project Image */}
+                    <div className="relative h-48 overflow-hidden">
+                      <img 
+                        src={project.image} 
+                        alt={project.title}
+                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-card/90 to-transparent"></div>
+                      <div className={`absolute top-4 right-4 p-3 rounded-xl bg-gradient-to-br ${project.color} group-hover:scale-110 transition-transform duration-300`}>
+                        <Icon className="h-6 w-6 text-white" />
                       </div>
+                    </div>
+                    
+                    <CardHeader>
+                      <CardTitle className="text-xl group-hover:text-primary transition-colors">{project.title}</CardTitle>
                     </CardHeader>
                     <CardContent className="space-y-4">
-                      <p className="text-muted-foreground leading-relaxed">{project.description}</p>
+                      <p className="text-muted-foreground leading-relaxed text-sm">{project.description}</p>
                       <div>
-                        <h4 className="font-semibold mb-2 flex items-center gap-2">
+                        <h4 className="font-semibold mb-2 flex items-center gap-2 text-sm">
                           <span className="text-primary">✨</span>
                           Key Achievements:
                         </h4>
-                        <ul className="space-y-2">
+                        <ul className="space-y-1.5">
                           {project.achievements.map((achievement, i) => (
-                            <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
-                              <span className="text-primary mt-1">•</span>
+                            <li key={i} className="text-xs text-muted-foreground flex items-start gap-2">
+                              <span className="text-primary mt-0.5">•</span>
                               <span>{achievement}</span>
                             </li>
                           ))}
                         </ul>
                       </div>
                       <div>
-                        <h4 className="font-semibold mb-2">Technologies Used:</h4>
-                        <div className="flex flex-wrap gap-2">
+                        <h4 className="font-semibold mb-2 text-sm">Technologies Used:</h4>
+                        <div className="flex flex-wrap gap-1.5">
                           {project.skills.map((skill) => (
-                            <Badge key={skill} variant="outline" className="border-primary/50 hover:bg-primary hover:text-primary-foreground transition-colors">
+                            <Badge key={skill} variant="outline" className="border-primary/50 hover:bg-primary hover:text-primary-foreground transition-colors text-xs">
                               {skill}
                             </Badge>
                           ))}
@@ -513,7 +564,6 @@ export default function Home() {
           </div>
         </footer>
       </div>
-
     </div>
   );
 }
