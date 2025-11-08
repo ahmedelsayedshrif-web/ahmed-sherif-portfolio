@@ -1,0 +1,27 @@
+# Data Analyst Portfolio TODO
+
+## Initial Setup & Structure
+- [x] Hero section with name, title, and professional tagline
+- [x] About section with bio and skills
+- [x] Projects showcase section with data analysis case studies
+- [x] Contact section with email and social links
+- [x] Responsive navigation header
+- [x] Smooth scroll animations
+- [x] Dark theme with modern minimal design
+- [x] Professional typography and color scheme
+
+## Future Customization (After CV Received)
+- [x] Replace placeholder content with actual CV information
+- [x] Add real project details and case studies
+- [x] Update contact information
+- [x] Add professional photo
+- [x] Customize color scheme if needed
+
+## User Requirements (New)
+- [x] Extract all personal details from CV (Ahmed.CV.pdf)
+- [x] Get projects from LinkedIn profile (www.linkedin.com/in/ahmed-s-sherif)
+- [x] Add SQL to skills section
+- [x] Process personal photo and remove background
+- [x] Add professional animations throughout the site
+- [x] Add icons for software/tools used
+- [x] Ensure all CV information is reflected in the portfolio
