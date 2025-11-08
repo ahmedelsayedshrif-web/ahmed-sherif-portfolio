@@ -25,3 +25,15 @@
 - [x] Add professional animations throughout the site
 - [x] Add icons for software/tools used
 - [x] Ensure all CV information is reflected in the portfolio
+
+## Enhancement Requirements
+- [x] Add animated background with blur effect representing data analysis
+- [x] Adjust photo size and position (move down)
+- [x] Add Figma to design skills
+- [x] Emphasize data visualization expertise
+- [x] Remove "Junior" from title
+- [x] Add SQL to main title alongside Power BI & Excel
+- [x] Add CV download button above hero section
+- [x] Get project images from LinkedIn with captions
+- [x] Add program/software icons throughout the site
+- [x] Improve overall professionalism significantly
