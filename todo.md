@@ -47,3 +47,6 @@
 - [x] Add Full Data Analysis Power BI project
 - [x] Add Sales Dashboard project
 - [x] Add Excel Data Analysis project
+
+## Latest Change Request
+- [x] Remove project images from portfolio (keep descriptions only)

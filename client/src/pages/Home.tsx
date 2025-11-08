@@ -460,21 +460,13 @@ export default function Home() {
                 const Icon = project.icon;
                 return (
                   <Card key={index} className="bg-card/30 backdrop-blur-xl border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 group overflow-hidden">
-                    {/* Project Image */}
-                    <div className="relative h-48 overflow-hidden">
-                      <img 
-                        src={project.image} 
-                        alt={project.title}
-                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-card/90 to-transparent"></div>
-                      <div className={`absolute top-4 right-4 p-3 rounded-xl bg-gradient-to-br ${project.color} group-hover:scale-110 transition-transform duration-300`}>
-                        <Icon className="h-6 w-6 text-white" />
-                      </div>
-                    </div>
-                    
                     <CardHeader>
-                      <CardTitle className="text-xl group-hover:text-primary transition-colors">{project.title}</CardTitle>
+                      <div className="flex items-start justify-between gap-4">
+                        <CardTitle className="text-xl group-hover:text-primary transition-colors flex-1">{project.title}</CardTitle>
+                        <div className={`p-3 rounded-xl bg-gradient-to-br ${project.color} group-hover:scale-110 transition-transform duration-300 flex-shrink-0`}>
+                          <Icon className="h-6 w-6 text-white" />
+                        </div>
+                      </div>
                     </CardHeader>
                     <CardContent className="space-y-4">
                       <p className="text-muted-foreground leading-relaxed text-sm">{project.description}</p>
